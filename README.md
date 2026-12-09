@@ -6,22 +6,6 @@ Web coordinator and developer with experience in public communication, digital p
 
 ---
 
-### Veronica for Mac
-
-A native, open-source macOS app for safely organizing and maintaining media libraries.
-
-<p align="left">
-  <a href="https://github.com/tristanvangarsse/veronica-mac-app">
-    <img src="https://github.com/tristanvangarsse/veronica-mac-app/raw/main/docs/assets/veronica-icon.jpg" alt="Veronica for Mac — media library maintenance app" width="150">
-  </a>
-</p>
-
-**[Explore Veronica on GitHub](https://github.com/tristanvangarsse/veronica-mac-app)** · **[Download the beta](https://github.com/tristanvangarsse/veronica-mac-app/releases)**
-
-⭐ Stars are appreciated!
-
----
-
 ### Tech Stack
 <p>
   <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
